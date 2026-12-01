@@ -57,7 +57,7 @@ async def main():
 
 
             await tcp.write_memory(0, valueX_0) 
-            await tcp.write_memory(5, valueY_0)   
+            await tcp.write_memory(0, valueY_0)   
 
   
         print(
@@ -67,7 +67,7 @@ async def main():
             sep="\n"
         )
          
-        await asyncio.sleep(20)
+        await asyncio.sleep(.2)
 
 
 asyncio.run(main())
