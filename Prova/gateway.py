@@ -57,7 +57,7 @@ async def main():
 
 
             await tcp.write_memory(0, valueX_0) 
-            await tcp.write_memory(0, valueY_0)   
+            await tcp.write_memory(10, valueY_0)   
 
   
         print(
